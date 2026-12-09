@@ -14,7 +14,7 @@ Most of my product code lives in **private repositories**, because these are com
 
 | Product | What it is | My role | Stack |
 |---|---|---|---|
-| **engOS** | An engineering and product management dashboard that connects Jira, GitHub and AI agents to automate development, QA, deployment and insights | Creator: design and full-stack build | TypeScript · AI agents · GitHub/Jira APIs |
+| **[engOS](https://github.com/jacob-arlington/engos-showcase)** | An engineering and product management dashboard that connects Jira, GitHub and AI agents to automate development, QA, deployment and insights · [code](https://github.com/jacob-arlington/engos-showcase) | Creator: design and full-stack build | React · TypeScript · Python/FastAPI · AI agents · GitHub/Jira APIs |
 | **[LovoLemon](https://lovolemon.com/)** | A compatibility-first web and mobile platform: personality matching, identity verification, safety workflows and an AI conversational onboarding flow | Co-Founder & Product Builder | Flutter · Web · LLM integration |
 | **[Agometis](https://github.com/jacob-arlington/agometis-showcase)** | A professional networking and skill-sharing platform · [code](https://github.com/jacob-arlington/agometis-showcase) | Founder: design and full-stack build | TypeScript · Docker · OpenSearch · Playwright CI/CD |
 | **[Xerotact (SHIELD-X)](https://xerotact.com/)** | A WordPress security hardening and WAF plugin with a licensing system · [code](https://github.com/jacob-arlington/shield-x-showcase) | Creator: concept to release | PHP · WordPress |
